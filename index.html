@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bucket Configuration - Mossy Creek Wealth Management</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="header-content">
+                <div class="logo-container">
+                    <img src="logo.svg" alt="Mossy Creek Wealth Management" class="logo">
+                </div>
+                <h1>Bucket Configuration Worksheet</h1>
+                <p>Customize which survey answers trigger which action buckets in HubSpot</p>
+            </div>
+        </header>
+
+        <div class="progress-bar">
+            <div class="progress-info">
+                <strong><span id="progress-count">0</span> of 10</strong> questions reviewed
+            </div>
+            <div class="progress-info">
+                <strong><span id="changes-count">0</span></strong> changes made
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="instructions">
+                <h2>Instructions</h2>
+                <p><strong>1.</strong> Review each question below and see our recommended bucket mappings</p>
+                <p><strong>2.</strong> Use the dropdown menus to change any recommendations you disagree with</p>
+                <p><strong>3.</strong> Questions with changes will be marked with a "Changed" indicator</p>
+                <p><strong>4.</strong> Review your changes at the bottom before submitting</p>
+                <p><strong>5.</strong> Click "Submit Configuration" when done</p>
+            </div>
+
+            <div id="accordion-container"></div>
+
+            <div class="review-section" id="review-section" style="display:none;">
+                <h2 class="review-header">Review Your Changes</h2>
+                <p class="review-description">
+                    You've made changes to the following recommendations. Please review before submitting.
+                </p>
+                <ul class="review-list" id="review-list"></ul>
+            </div>
+
+            <button class="submit-button" id="submit-button">
+                Submit Configuration
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
